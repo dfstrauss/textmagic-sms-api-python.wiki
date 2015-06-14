@@ -39,6 +39,7 @@ It takes these parameters:
   * `phone`: A single phone number or a list of phone numbers. A number consists of digits only - starting with the country code.
   * `max_length`: (Optional) Maximum number of messages to split text into. By default a message is split automatically into a maximum of three separate messages. The maximum length for an ASCII message is around 160 characters and for Unicode it is around 70 characters. You can read more about message length at http://api.textmagic.com/https-api/message-length.
   * `send_time`: (Optional) A `time.struct_time` or a "unix time" (seconds since the epoch) indicating when the message is to be sent.
+  * `sender`: (Optional) Your Custom Sender ID. (See http://api.textmagic.com/https-api/sender-id)
 
 The response contains:
   * `message_id`: A dictionary with system allocated message ids as keys and destination phone numbers as values.
